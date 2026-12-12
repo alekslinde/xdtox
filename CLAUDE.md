@@ -1,7 +1,5 @@
 # XDtox — Claude Config
 
-> Inherits global values from ~/.claude/CLAUDE.md
-
 A Figma plugin that strips Adobe XD SVG import artifacts (wrapper groups, clip
 masks, background vector paths) from frames in one click.
 
